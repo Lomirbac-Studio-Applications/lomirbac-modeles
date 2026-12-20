@@ -1,6 +1,6 @@
-# Latente : modèles de lecture
+# Lomirbac School : modèles de lecture
 
-Ce dépôt ne contient **aucun code**. Il héberge les fichiers de modèle que l'application Latente télécharge elle-même : Paramètres › Lecteur de bons › Installer.
+Ce dépôt ne contient **aucun code**. Il héberge les fichiers de modèle que l'application Lomirbac School télécharge elle-même : Paramètres › Lecteur de bons › Installer.
 Vous n'avez rien à télécharger à la main.
 
 ## Qwen3.5-2B, moteur « Léger »
